@@ -1,0 +1,22 @@
+*{
+box-sizing:border-box; 
+margin:0%;
+padding:0%;
+
+
+
+}
+.musicas {
+margin-top: 20px;
+}
+.card img {
+    width:300px;
+    margin-top: 10px; /*margem do topo*/
+   border-radius:10px; /*bloco*/
+}
+
+.card {
+
+    width: 420px; /* tamanho da fonte */
+    display: inline-block; /*bloco em linha */
+}
